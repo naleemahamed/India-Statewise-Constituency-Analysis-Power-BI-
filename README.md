@@ -17,9 +17,9 @@ This project demonstrates skills in **data analysis, data visualization, and das
 
 ## 📊 Dashboard Preview
 
-![Dashboard 1](Screenshots/DashBoard%201.png)
-![Dashboard 2](Screenshots/DashBoard%202.png)
-![Dashboard 3](Screenshots/DashBoard%203.png)
+![Dashboard 1](DashBoard%201.png)
+![Dashboard 2](DashBoard%202.png)
+![Dashboard 3](DashBoard%203.png)
 
 ---
 
